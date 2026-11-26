@@ -1,0 +1,27 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0b1c2c;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#scene, #hud {
+  position: fixed;
+  inset: 0;
+  display: block;
+}
+
+#scene { z-index: 1; }
+#hud { z-index: 2; pointer-events: none; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
